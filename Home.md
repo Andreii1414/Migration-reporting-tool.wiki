@@ -113,6 +113,19 @@ The system integrates a knowledge graph stored in GraphDB (Ontotext) Cloud, enab
 This project requires certain environment variables and configuration settings to run correctly. These settings can be found at <a href="">this link</a>.
 
 
+## Deliverables
+1. Public Wiki: 
+2. Falsehooh, UI Faces, C4 Model, Design Docs:
+3. API Specification (OpenAPI/GraphQL):
+4. Technical Report (Scholarly HTML):
+    - Internal data structures and models used in the application
+    - Technical details of the API (REST/GraphQL) and its architecture
+    - RDF-based knowledge models, ontologies, taxonomies, or vocabularies used
+    - Integration of external knowledge bases (Wikidata, DBpedia, etc.), including non-trivial SPARQL queries
+    - User Guide
+5. Fully Deployed Solution:
+
+
 <!-- Getting Started -->
 ## Getting Started
 
