@@ -115,7 +115,7 @@ This project requires certain environment variables and configuration settings t
 
 ## Deliverables
 1. Public Wiki: 
-2. Falsehooh, UI Faces, C4 Model, Design Docs: https://docs.google.com/document/d/1Bl7rBoMQgfKZMvLB0fGxFYaK7EEDNZuoTHBYo6DZlEk/edit?usp=sharing
+2. Falsehood, UI Faces, C4 Model, Design Docs: https://docs.google.com/document/d/1Bl7rBoMQgfKZMvLB0fGxFYaK7EEDNZuoTHBYo6DZlEk/edit?usp=sharing
 3. API Specification (OpenAPI/GraphQL):
 4. Technical Report (Scholarly HTML):
     - Internal data structures and models used in the application
