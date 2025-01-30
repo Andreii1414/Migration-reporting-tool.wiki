@@ -116,7 +116,7 @@ This project requires certain environment variables and configuration settings t
 ## Deliverables
 1. Public Wiki: https://github.com/Andreii1414/Migration-reporting-tool/wiki
 2. Falsehood, UI Faces, C4 Model, Design Docs: https://docs.google.com/document/d/1Bl7rBoMQgfKZMvLB0fGxFYaK7EEDNZuoTHBYo6DZlEk/edit?usp=sharing
-3. API Specification (OpenAPI/GraphQL):
+3. API Specification (OpenAPI/GraphQL): https://app.swaggerhub.com/apis/mirt/Migration-Reporting-Tool/1.0.0
 4. Technical Report (Scholarly HTML):
     - Internal data structures and models used in the application
     - Technical details of the API (REST/GraphQL) and its architecture
