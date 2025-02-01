@@ -12,10 +12,10 @@ Welcome to the Migration-reporting-tool wiki!
   * [Features](#features)
   * [Color Reference](#-color-reference)
   * [Environment Variables](#environment-variables)
+- [Deliverables](#deliverables)
 - [Getting Started](#getting-started)
   * [Prerequisites](#prerequisites)
   * [Installation](#installation)
-  * [Deployment](#deployment)
 - [Usage](#usage)
 - [Acknowledgements](#acknowledgements)
 
@@ -193,18 +193,6 @@ npm install
 ```bash
 npm start
 ```
-
-
-<!-- Deployment -->
-### Deployment
-
-<h6>To deploy the project, run:</h6>
-
-```bash
-npm run build
-npm run deploy
-```
-
 
 <!-- Usage -->
 ## Usage
