@@ -13,6 +13,8 @@ Welcome to the Migration-reporting-tool wiki!
   * [Color Reference](#-color-reference)
   * [Environment Variables](#environment-variables)
 - [Deliverables](#deliverables)
+  * [Team contributions] (#team-contributions)
+  * [Project progress] (#project-progress)
 - [Getting Started](#getting-started)
   * [Prerequisites](#prerequisites)
   * [Installation](#installation)
@@ -125,12 +127,24 @@ This project requires certain environment variables and configuration settings t
     - User Guide: https://www.youtube.com/watch?v=POh1sB7q3CQ
 5. Fully Deployed Solution: https://migration-reporting-tool-frontend.onrender.com/
 
-Team Contributions:
+###Team Contributions:
 <ul>
 <li>Andrei Apricopoai: Implemented authentication features (login, register, Google login, password reset), set up the project and created the reporting form.</li>
 <li>Andrei Socoteala: Developed data extraction from Flickr, migrated data to GraphDB, created queries for predefined statistics, and built the endpoint route for custom SPARQL statistics.</li>
 <li>Both: Created the interactive map displaying bird sightings.</li>
 </ul>
+
+###Project Progress
+<ul>
+<li>Progress 1: Andrei Apricopoai set up the project using Node.js, React, and MongoDB</li>
+<li>Progress 2: Andrei Socoteala created the system that extracts data from Flickr using the Flickr API, Google Vision API, and Big Data Cloud API.</li>
+<li>Progress 3: Andrei Apricopoai created the report form system, including the frontend interface for user submissions.</li>
+<li>Progress 4: Andrei Socoteala built the system that migrates extracted data to GraphDB and generates predefined statistical queries.</li>
+<li>Progress 5: Andrei Socoteala developed the SPARQL endpoint system for handling custom statistics queries.</li>
+<li>Progress 6: Both created the interactive map system, including frontend and backend integration for visualizing bird sightings.</li>
+<li>Progress 7: Andrei Apricopoai built the authentication system, including frontend and backend for login, register, Google login, password reset, and user session management.</li>
+</ul>
+
 <!-- Getting Started -->
 ## Getting Started
 
