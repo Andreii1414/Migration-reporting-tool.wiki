@@ -125,6 +125,10 @@ This project requires certain environment variables and configuration settings t
     - User Guide: https://www.youtube.com/watch?v=POh1sB7q3CQ
 5. Fully Deployed Solution: https://migration-reporting-tool-frontend.onrender.com/
 
+Team Contributions:
+Andrei Apricopoai: Implemented authentication features (login, register, Google login, password reset), set up the project and created the reporting form. 
+Andrei Socoteala: Developed data extraction from Flickr, migrated data to GraphDB, created queries for predefined statistics, and built the endpoint route for custom SPARQL statistics.
+Both: Created the interactive map displaying bird sightings.
 
 <!-- Getting Started -->
 ## Getting Started
