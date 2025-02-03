@@ -117,13 +117,13 @@ This project requires certain environment variables and configuration settings t
 1. Public Wiki: https://github.com/Andreii1414/Migration-reporting-tool/wiki
 2. Falsehood, UI Faces, C4 Model, Design Docs: https://docs.google.com/document/d/1Bl7rBoMQgfKZMvLB0fGxFYaK7EEDNZuoTHBYo6DZlEk/edit?usp=sharing
 3. API Specification (OpenAPI/GraphQL): https://app.swaggerhub.com/apis/mirt/Migration-Reporting-Tool/1.0.0
-4. Technical Report (Scholarly HTML):
+4. Technical Report (Scholarly HTML): https://github.com/Andreii1414/Migration-reporting-tool/blob/main/tehnical%20report/tehnical-report.html
     - Internal data structures and models used in the application
     - Technical details of the API (REST/GraphQL) and its architecture
     - RDF-based knowledge models, ontologies, taxonomies, or vocabularies used
     - Integration of external knowledge bases (Wikidata, DBpedia, etc.), including non-trivial SPARQL queries
-    - User Guide
-5. Fully Deployed Solution:
+    - User Guide: https://www.youtube.com/watch?v=POh1sB7q3CQ
+5. Fully Deployed Solution: https://migration-reporting-tool-frontend.onrender.com/
 
 
 <!-- Getting Started -->
