@@ -22,6 +22,7 @@ Welcome to the Migration-reporting-tool wiki!
 - [Acknowledgements](#acknowledgements)
 
   
+The application can be found at: https://migration-reporting-tool-frontend.onrender.com/ It may take about a minute to start, as we are using a free service, and the application may become inactive. After that, it will work properly.
 
 <!-- About the Project -->
 ## About the Project
