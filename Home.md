@@ -128,6 +128,7 @@ This project requires certain environment variables and configuration settings t
 5. Fully Deployed Solution: https://migration-reporting-tool-frontend.onrender.com/
 
 ###Team Contributions:
+
 <ul>
 <li>Andrei Apricopoai: Implemented authentication features (login, register, Google login, password reset), set up the project and created the reporting form.</li>
 <li>Andrei Socoteala: Developed data extraction from Flickr, migrated data to GraphDB, created queries for predefined statistics, and built the endpoint route for custom SPARQL statistics.</li>
@@ -135,6 +136,7 @@ This project requires certain environment variables and configuration settings t
 </ul>
 
 ###Project Progress
+
 <ul>
 <li>Progress 1: Andrei Apricopoai set up the project using Node.js, React, and MongoDB</li>
 <li>Progress 2: Andrei Socoteala created the system that extracts data from Flickr using the Flickr API, Google Vision API, and Big Data Cloud API.</li>
