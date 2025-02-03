@@ -13,8 +13,8 @@ Welcome to the Migration-reporting-tool wiki!
   * [Color Reference](#-color-reference)
   * [Environment Variables](#environment-variables)
 - [Deliverables](#deliverables)
-  * [Team contributions] (#team-contributions)
-  * [Project progress] (#project-progress)
+  * [Team contributions](#team-contributions)
+  * [Project progress](#project-progress)
 - [Getting Started](#getting-started)
   * [Prerequisites](#prerequisites)
   * [Installation](#installation)
@@ -127,7 +127,7 @@ This project requires certain environment variables and configuration settings t
     - User Guide: https://www.youtube.com/watch?v=POh1sB7q3CQ
 5. Fully Deployed Solution: https://migration-reporting-tool-frontend.onrender.com/
 
-### Team Contributions:
+### Team Contributions
 
 <ul>
 <li>Andrei Apricopoai: Implemented authentication features (login, register, Google login, password reset), set up the project and created the reporting form.</li>
