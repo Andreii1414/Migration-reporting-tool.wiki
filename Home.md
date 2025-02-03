@@ -127,7 +127,7 @@ This project requires certain environment variables and configuration settings t
     - User Guide: https://www.youtube.com/watch?v=POh1sB7q3CQ
 5. Fully Deployed Solution: https://migration-reporting-tool-frontend.onrender.com/
 
-###Team Contributions:
+### Team Contributions:
 
 <ul>
 <li>Andrei Apricopoai: Implemented authentication features (login, register, Google login, password reset), set up the project and created the reporting form.</li>
@@ -135,7 +135,7 @@ This project requires certain environment variables and configuration settings t
 <li>Both: Created the interactive map displaying bird sightings.</li>
 </ul>
 
-###Project Progress
+### Project Progress
 
 <ul>
 <li>Progress 1: Andrei Apricopoai set up the project using Node.js, React, and MongoDB</li>
